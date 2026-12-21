@@ -37,6 +37,6 @@ jobs:
           node-version: lts/*
 
       - name: Release
-        uses: igordanchenko/actions/semantic-release@977827a1892c52e897eadd50846d512ba12ddbfc # v1.4.0
+        uses: igordanchenko/actions/semantic-release@cf3464e153e558b95b599cb569f8de868d379782 # v1.6.2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
